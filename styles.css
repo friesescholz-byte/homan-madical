@@ -64,7 +64,7 @@ body {
   background-color: var(--color-bg-white);
   color: var(--color-text-dark);
   line-height: 1.6;
-  overflow-x: hidden;
+  overflow-x: clip;
 }
 
 h1, h2, h3, h4, h5, h6 {
@@ -495,7 +495,7 @@ button, input, select, textarea {
 /* --- 7. Hero Section --- */
 .hero {
   position: relative;
-  overflow: hidden;
+  overflow: clip;
   padding-top: 180px;
   padding-bottom: 120px;
   background-color: var(--color-primary-dark);
@@ -1890,11 +1890,13 @@ button, input, select, textarea {
     gap: 32px;
   }
 
-  /* Prevent horizontal scroll on mobile */
+  /* Prevent horizontal scroll on mobile without creating vertical scroll containers on iOS */
   .section,
-  .section-company-quality,
+  .section-company-quality {
+    overflow-x: clip;
+  }
   .container {
-    overflow-x: hidden;
+    overflow: visible;
   }
 
   /* Compact stats and reviews grid mobile fixes */
