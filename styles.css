@@ -1849,16 +1849,22 @@ button, input, select, textarea {
     margin-bottom: 32px;
   }
 
+  .footer {
+    padding-bottom: 72px;
+  }
+
   .footer-bottom {
     flex-direction: column;
     align-items: center;
     text-align: center;
     padding-top: 24px;
-    gap: 12px;
+    gap: 14px;
   }
 
   .footer-legal-links {
-    gap: 16px;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px 20px;
   }
 
   .modal-content {

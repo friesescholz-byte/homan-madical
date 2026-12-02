@@ -12,6 +12,8 @@ const translations = {
     "meta.description": "HOMANN-MEDICAL ist Ihr zuverlässiger deutscher Partner für hochwertige Wundschnellverbände, Pflaster und medizinische Verbandstoffe. Seit über 80 Jahren Marktführer für Industrie, Handel und Private Label Lösungen. Made in Germany.",
     "meta.title_cert": "Zertifikate & Qualitätsmanagement | HOMANN-MEDICAL",
     "meta.description_cert": "Offizielle ISO 13485:2016 Zertifikate und MDR-Konformitätsnachweise der HOMANN-MEDICAL GmbH u. Co. KG. Höchste deutsche Qualität und Sicherheit.",
+    "meta.title_wb": "Whistleblowing / Hinweisgeberschutz | HOMANN-MEDICAL",
+    "meta.description_wb": "Vertrauliches Hinweisgebersystem nach dem Hinweisgeberschutzgesetz (HinSchG) der HOMANN-MEDICAL GmbH u. Co. KG sowie Hinweise auf die externe Meldestelle des Bundes.",
 
     // Header & Navigation
     "nav.home": "Startseite",
@@ -174,6 +176,51 @@ const translations = {
     "footer.impressum": "Impressum",
     "footer.datenschutz": "Datenschutz",
     "footer.barrierefreiheit": "Barrierefreiheit",
+    "footer.whistleblowing": "Hinweisgeberschutz",
+
+    // Whistleblowing Page
+    "wb.eyebrow": "Compliance & Hinweisgeberschutz (HinSchG)",
+    "wb.hero_title": "Whistleblowing & Hinweisgeberschutz",
+    "wb.hero_desc": "Die Einführung von Meldestellen ist ein wesentlicher Bestandteil des Hinweisgeberschutzgesetzes. Diese Stellen dienen dazu, Rechtsverstöße zu identifizieren, zu untersuchen und zu ahnden.",
+    "wb.intro_title": "Vertrauliches Meldesystem",
+    "wb.intro_text": "Der Schutz von Hinweisgebern („Whistleblowern“) vor Benachteiligungen, die ihnen aufgrund ihrer Meldungen drohen könnten, ist dabei besonders wichtig. Diese Schutzmaßnahmen sollen verhindern, dass potenzielle Hinweisgeber abgeschreckt werden. Durch rechtzeitige Meldungen können Verstöße frühzeitig erkannt und Schäden für Unternehmen, Mitarbeitende und Geschäftspartner minimiert werden. Bitte beachten Sie, dass Verdachtsmomente und Anschuldigungen erhebliche Auswirkungen haben können. Daher bitten wir Sie, dieses Meldesystem mit der gebotenen Verantwortung und Sorgfalt zu nutzen.",
+    "wb.form_success": "Vielen Dank. Ihre vertrauliche Meldung wurde sicher übermittelt und wird umgehend von der zuständigen Stelle geprüft.",
+    "wb.ref_label": "Bearbeitungsnummer (bei bestehender Meldung)",
+    "wb.ref_placeholder": "Optional – falls bereits vorhanden",
+    "wb.name_label": "Name (freiwillig)",
+    "wb.name_placeholder": "Optional – leer lassen für anonyme Meldung",
+    "wb.email_label": "E-Mail-Adresse (für gesetzliche Status-Rückmeldung)",
+    "wb.email_hint": "Um die gesetzlich erforderliche Kommunikation über den Status des Verfahrens sicherzustellen, benötigen wir eine E-Mail-Adresse. Diese muss keinen Rückschluss auf Ihre Person ermöglichen.",
+    "wb.email_placeholder": "z.B. anonyme-adresse@anbieter.de",
+    "wb.phone_label": "Telefonnummer (freiwillig)",
+    "wb.phone_placeholder": "Optional – für eventuelle Rückfragen",
+    "wb.country_label": "Land des Vorfalls",
+    "wb.country_placeholder": "z.B. Deutschland",
+    "wb.company_label": "Betroffenes Unternehmen",
+    "wb.company_placeholder": "z.B. HOMANN-MEDICAL GmbH u. Co. KG",
+    "wb.relation_label": "Wie stehen Sie zu unserem Unternehmen?",
+    "wb.rel_placeholder": "Bitte auswählen...",
+    "wb.rel_employee": "Mitarbeiter / Mitarbeiterin",
+    "wb.rel_customer": "Kunde / Kundin",
+    "wb.rel_supplier": "Lieferant oder Dienstleister",
+    "wb.rel_other": "Andere Beziehung",
+    "wb.rel_none": "Keine Angaben",
+    "wb.guide_title": "Hilfreiche Leitfragen für Ihre Schilderung:",
+    "wb.guide_1": "Wer war für den Verstoß verantwortlich?",
+    "wb.guide_2": "Was genau ist geschehen?",
+    "wb.guide_3": "Wo fand der Vorfall statt?",
+    "wb.guide_4": "Wann hat er sich ereignet?",
+    "wb.guide_5": "Wie kann der Verstoß nachgewiesen werden?",
+    "wb.message_label": "Bitte schildern Sie den Vorfall so ausführlich wie möglich",
+    "wb.message_placeholder": "Beschreiben Sie hier den Sachverhalt möglichst konkret. Sollten Dokumente oder Nachweise erforderlich sein, können diese im weiteren Verfahren sicher nachgereicht werden...",
+    "wb.privacy_text": "Ich habe die <a href=\"javascript:void(0);\" id=\"datenschutz-link\">Datenschutzerklärung</a> gelesen und stimme der vertraulichen Verarbeitung meiner Angaben im Rahmen des HinSchG zu.",
+    "wb.form_submit": "Meldung vertraulich absenden",
+    "wb.ext_title": "Externe Meldestelle des Bundes (BfJ)",
+    "wb.ext_desc": "Gemäß § 13 Abs. 2 Hinweisgeberschutzgesetz (HinSchG) haben Sie jederzeit das Recht, sich direkt an die offizielle externe Meldestelle des Bundes beim Bundesamt für Justiz zu wenden.",
+    "wb.ext_btn": "Zum Portal des Bundesamts für Justiz ↗",
+    "wb.post_title": "Vertraulicher Postweg",
+    "wb.post_desc": "Für eine vollständig anonyme Meldung ohne digitale Übermittlung können Sie Ihr Anliegen auch jederzeit schriftlich per Post an unsere interne Meldestelle richten:",
+    "wb.post_address": "<strong>HOMANN-MEDICAL GmbH u. Co. KG</strong><br>„Vertraulich – Interne Meldestelle“<br>Am Weserufer 39<br>31592 Stolzenau",
 
     // Certificates Page
     "cert.eyebrow": "Qualitätsmanagement & Compliance",
@@ -217,6 +264,8 @@ const translations = {
     "meta.description": "HOMANN-MEDICAL is your reliable German partner for premium adhesive bandages, plasters, and medical dressings. Market leader with over 80 years of excellence. Made in Germany.",
     "meta.title_cert": "Certificates & Quality Management | HOMANN-MEDICAL",
     "meta.description_cert": "Official ISO 13485:2016 certificates and MDR compliance documentation of HOMANN-MEDICAL GmbH u. Co. KG. German quality and certified safety.",
+    "meta.title_wb": "Whistleblowing & Compliance Reporting | HOMANN-MEDICAL",
+    "meta.description_wb": "Confidential whistleblowing reporting system under the German Whistleblower Protection Act (HinSchG) for HOMANN-MEDICAL GmbH u. Co. KG.",
 
     // Header & Navigation
     "nav.home": "Home",
@@ -379,6 +428,51 @@ const translations = {
     "footer.impressum": "Legal Notice",
     "footer.datenschutz": "Privacy Policy",
     "footer.barrierefreiheit": "Accessibility",
+    "footer.whistleblowing": "Whistleblowing",
+
+    // Whistleblowing Page
+    "wb.eyebrow": "Compliance & Whistleblower Protection",
+    "wb.hero_title": "Whistleblowing & Reporting Channel",
+    "wb.hero_desc": "The establishment of reporting offices is an essential part of the Whistleblower Protection Act. These channels serve to identify, investigate, and address legal violations.",
+    "wb.intro_title": "Confidential Reporting System",
+    "wb.intro_text": "Protecting whistleblowers against retaliation they might face as a result of their reports is of utmost importance. These safeguards are designed to ensure potential whistleblowers are not deterred. Timely reporting allows violations to be identified early and minimizes harm to the company, employees, and business partners. Please keep in mind that suspicions and allegations can have serious consequences, so we ask that you use this reporting channel responsibly and with due care.",
+    "wb.form_success": "Thank you. Your confidential report has been securely submitted and will be reviewed promptly by the responsible office.",
+    "wb.ref_label": "Case Reference Number (for existing reports)",
+    "wb.ref_placeholder": "Optional – if already available",
+    "wb.name_label": "Name (optional)",
+    "wb.name_placeholder": "Optional – leave blank for an anonymous report",
+    "wb.email_label": "Email Address (for statutory status updates)",
+    "wb.email_hint": "To ensure legally required communication regarding the status of the proceedings, we require an email address. It does not need to allow identification of your person.",
+    "wb.email_placeholder": "e.g. anonymous-mailbox@provider.com",
+    "wb.phone_label": "Phone Number (optional)",
+    "wb.phone_placeholder": "Optional – for potential follow-up questions",
+    "wb.country_label": "Country of Incident",
+    "wb.country_placeholder": "e.g. Germany",
+    "wb.company_label": "Company Concerned",
+    "wb.company_placeholder": "e.g. HOMANN-MEDICAL GmbH u. Co. KG",
+    "wb.relation_label": "What is your relationship to our company?",
+    "wb.rel_placeholder": "Please select...",
+    "wb.rel_employee": "Employee",
+    "wb.rel_customer": "Customer",
+    "wb.rel_supplier": "Supplier or Service Provider",
+    "wb.rel_other": "Other Relationship",
+    "wb.rel_none": "Prefer not to say",
+    "wb.guide_title": "Helpful points to include in your report:",
+    "wb.guide_1": "Who was responsible for the violation?",
+    "wb.guide_2": "What exactly happened?",
+    "wb.guide_3": "Where did the incident take place?",
+    "wb.guide_4": "When did it occur?",
+    "wb.guide_5": "How can the violation be substantiated or proven?",
+    "wb.message_label": "Please describe the incident in as much detail as possible",
+    "wb.message_placeholder": "Please describe the facts as specifically as possible. Supporting documents or evidence can be submitted securely during further proceedings if required...",
+    "wb.privacy_text": "I have read the <a href=\"javascript:void(0);\" id=\"datenschutz-link\">Privacy Policy</a> and consent to the confidential processing of my report under the Whistleblower Protection Act.",
+    "wb.form_submit": "Submit Confidential Report",
+    "wb.ext_title": "Federal External Reporting Office (BfJ)",
+    "wb.ext_desc": "Pursuant to Section 13 (2) of the German Whistleblower Protection Act (HinSchG), you have the right at any time to contact the official Federal External Reporting Office at the Federal Office of Justice directly.",
+    "wb.ext_btn": "Visit Federal Office of Justice Portal ↗",
+    "wb.post_title": "Confidential Postal Mail",
+    "wb.post_desc": "For a completely anonymous report without digital transmission, you may also send your report by postal mail at any time to our internal reporting office:",
+    "wb.post_address": "<strong>HOMANN-MEDICAL GmbH u. Co. KG</strong><br>“Confidential – Internal Reporting Office”<br>Am Weserufer 39<br>31592 Stolzenau, Germany",
 
     // Certificates Page
     "cert.eyebrow": "Quality Management & Compliance",
@@ -500,11 +594,18 @@ window.HomannI18n = (function() {
 
     // Page Title & Meta Description
     const isCertPage = window.location.pathname.includes('zertifikate');
+    const isWbPage = window.location.pathname.includes('whistleblowing');
     if (isCertPage) {
       if (dict['meta.title_cert']) document.title = dict['meta.title_cert'];
       const metaDesc = document.querySelector('meta[name="description"]');
       if (metaDesc && dict['meta.description_cert']) {
         metaDesc.setAttribute('content', dict['meta.description_cert']);
+      }
+    } else if (isWbPage) {
+      if (dict['meta.title_wb']) document.title = dict['meta.title_wb'];
+      const metaDesc = document.querySelector('meta[name="description"]');
+      if (metaDesc && dict['meta.description_wb']) {
+        metaDesc.setAttribute('content', dict['meta.description_wb']);
       }
     } else {
       if (dict['meta.title']) document.title = dict['meta.title'];

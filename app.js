@@ -228,6 +228,99 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
+  // --- 6b. Whistleblowing Form Submission (Cloudflare Turnstile + Resend API) ---
+  const wbForm = document.getElementById('whistleblowing-form');
+  const wbSuccess = document.getElementById('wb-form-success');
+
+  if (wbForm && wbSuccess) {
+    wbForm.addEventListener('submit', async (e) => {
+      e.preventDefault();
+
+      const turnstileToken = window.turnstile ? window.turnstile.getResponse() : '';
+      if (!turnstileToken) {
+        alert(getT('contact.turnstile_alert', 'Bitte bestätigen Sie den Spam-Schutz (Turnstile).'));
+        return;
+      }
+
+      const submitBtn = wbForm.querySelector('button[type="submit"]');
+      const originalText = submitBtn.textContent;
+      submitBtn.disabled = true;
+      submitBtn.textContent = getT('contact.form_submitting', 'Wird gesendet...');
+
+      try {
+        const refNumber = document.getElementById('wb-reference').value.trim();
+        const nameVal = document.getElementById('wb-name').value.trim() || 'Anonym / Keine Angabe';
+        const emailVal = document.getElementById('wb-email').value.trim();
+        const phoneVal = document.getElementById('wb-phone').value.trim() || 'Keine Angabe';
+        const countryVal = document.getElementById('wb-country').value.trim();
+        const companyVal = document.getElementById('wb-company').value.trim();
+        const relationVal = document.getElementById('wb-relation').value;
+        const detailsVal = document.getElementById('wb-message').value.trim();
+
+        const formattedMessage = [
+          '=== VERTRAULICHE MELDUNG (HINWEISGEBERSCHUTZ / WHISTLEBLOWING) ===',
+          refNumber ? `Bearbeitungsnummer (Nachmeldung): ${refNumber}` : 'Art: Neue Meldung',
+          `Land des Vorfalls: ${countryVal}`,
+          `Betroffenes Unternehmen: ${companyVal}`,
+          `Beziehung zum Unternehmen: ${relationVal}`,
+          `Telefon (freiwillig): ${phoneVal}`,
+          '',
+          '--- Schilderung des Vorfalls ---',
+          detailsVal
+        ].join('\n');
+
+        const payload = {
+          source: 'homan-madical',
+          turnstileToken: turnstileToken,
+          name: `[HinSchG-Meldung] ${nameVal}`,
+          company: companyVal,
+          email: emailVal,
+          phone: phoneVal,
+          product: 'Whistleblowing / Hinweisgeberschutz',
+          message: formattedMessage
+        };
+
+        const response = await fetch('https://friesescholzwebdesign.pages.dev/api/send-email', {
+          method: 'POST',
+          headers: {
+            'Content-Type': 'application/json'
+          },
+          body: JSON.stringify(payload)
+        });
+
+        const result = await response.json();
+
+        if (response.ok && result.success) {
+          wbForm.reset();
+          if (window.turnstile) {
+            window.turnstile.reset();
+          }
+
+          wbSuccess.style.display = 'block';
+          wbSuccess.scrollIntoView({ behavior: 'smooth', block: 'center' });
+
+          setTimeout(() => {
+            wbSuccess.style.display = 'none';
+          }, 10000);
+        } else {
+          alert(getT('contact.error_alert', 'Fehler beim Senden: ') + (result.message || 'Unbekannter Fehler. Bitte versuchen Sie es später erneut.'));
+          if (window.turnstile) {
+            window.turnstile.reset();
+          }
+        }
+      } catch (err) {
+        console.error('Whistleblowing submit error:', err);
+        alert(getT('contact.connection_error', 'Verbindungsfehler: Die Anfrage konnte nicht gesendet werden.'));
+        if (window.turnstile) {
+          window.turnstile.reset();
+        }
+      } finally {
+        submitBtn.disabled = false;
+        submitBtn.textContent = getT('wb.form_submit', originalText);
+      }
+    });
+  }
+
   // --- 7. Hero Background Slideshow ---
   const slides = document.querySelectorAll('.hero-slideshow .slide');
   if (slides.length > 1) {
